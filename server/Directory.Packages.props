@@ -10,6 +10,10 @@
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
 
+  <ItemGroup Label="Runtime">
+    <PackageVersion Include="NATS.Net" Version="3.4.1" />
+  </ItemGroup>
+
   <!--
     Tests run on Microsoft Testing Platform (global.json "test.runner"): xunit.v3 4.x is MTP-v2 by default and
     the .NET 10 SDK refuses VSTest for MTP apps. coverlet.MTP collects coverage; scripts/test.ps1 enforces the
@@ -19,6 +23,7 @@
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <PackageVersion Include="Shouldly" Version="4.3.0" />
     <PackageVersion Include="coverlet.MTP" Version="10.1.1" />
+    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="10.11.1" />
   </ItemGroup>
 
 </Project>

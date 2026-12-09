@@ -5,9 +5,13 @@
     <Project Path="src/Albion.Trader.Mcp/Albion.Trader.Mcp.csproj" />
     <Project Path="src/Albion.Trader.Collector/Albion.Trader.Collector.csproj" />
   </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Albion.Trader.Research/Albion.Trader.Research.csproj" />
+  </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Albion.Trader.Core.Tests/Albion.Trader.Core.Tests.csproj" />
     <Project Path="tests/Albion.Trader.Data.Tests/Albion.Trader.Data.Tests.csproj" />
+    <Project Path="tests/Albion.Trader.Research.Tests/Albion.Trader.Research.Tests.csproj" />
   </Folder>
   <Folder Name="/solution-items/">
     <File Path="Directory.Build.props" />

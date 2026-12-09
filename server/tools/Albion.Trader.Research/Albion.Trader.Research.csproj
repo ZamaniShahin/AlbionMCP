@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Phase 0 research tooling, not product code: records NATS fixtures, samples the REST API,
+    reports on fixture formats and generates the city-bonus reference from the game dumps.
+    Parsers proven here are candidates to move into Albion.Trader.Data in Phase 1/2.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NATS.Net" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Albion.Trader.Research.Tests" />
+  </ItemGroup>
+
+</Project>
