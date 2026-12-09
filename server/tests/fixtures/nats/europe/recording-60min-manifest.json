@@ -1,0 +1,28 @@
+{
+  "server": "europe",
+  "natsUrl": "nats://nats.albion-online-data.com:34222",
+  "startedAt": "2026-12-09T14:31:08.4191217+00:00",
+  "endedAt": "2026-12-09T15:31:08.4649061+00:00",
+  "requestedMinutes": 60,
+  "subjects": [
+    {
+      "subject": "goldprices.deduped",
+      "file": "goldprices.deduped.ndjson",
+      "messages": 4,
+      "payloadBytes": 25700,
+      "nonJsonPayloads": 0,
+      "firstReceivedAt": "2026-12-09T14:49:31.2543063+00:00",
+      "lastReceivedAt": "2026-12-09T15:07:48.1715182+00:00"
+    },
+    {
+      "subject": "markethistories.deduped",
+      "file": "markethistories.deduped.ndjson",
+      "messages": 516,
+      "payloadBytes": 2911591,
+      "nonJsonPayloads": 0,
+      "firstReceivedAt": "2026-12-09T14:31:51.5220582+00:00",
+      "lastReceivedAt": "2026-12-09T15:31:07.1121348+00:00"
+    }
+  ],
+  "tool": "Albion.Trader.Research 0.1.0.0"
+}

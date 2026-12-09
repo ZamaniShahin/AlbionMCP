@@ -1,0 +1,32 @@
+[
+  {
+    "name": "prices",
+    "url": "https://east.albion-online-data.com/api/v2/stats/prices/T4_BAG.json?locations=Black%20Market,Caerleon,Thetford,Lymhurst,Bridgewatch,Martlock,Fort%20Sterling,Brecilien&qualities=1,2,3,4,5",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:06:02.8817971Z",
+    "bytes": 12140,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "gold",
+    "url": "https://east.albion-online-data.com/api/v2/stats/gold.json?count=24",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:06:03.8836035Z",
+    "bytes": 1201,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "festivities",
+    "url": "https://east.albion-online-data.com/api/v2/stats/festivities",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:06:04.8901370Z",
+    "bytes": 694,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  }
+]

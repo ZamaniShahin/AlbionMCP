@@ -1,0 +1,92 @@
+[
+  {
+    "name": "swagger_doc",
+    "url": "https://europe.albion-online-data.com/api/v2/swagger_doc",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:05:50.7586482Z",
+    "bytes": 11601,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "prices",
+    "url": "https://europe.albion-online-data.com/api/v2/stats/prices/T4_BAG,T6_2H_WARBOW%401,T4_ARMOR_CLOTH_SET3%402,T4_RUNE,T4_ROCK_LEVEL1%401,T7_FIBER_LEVEL1%401.json?locations=Black%20Market,Caerleon,Thetford,Lymhurst,Bridgewatch,Martlock,Fort%20Sterling,Brecilien&qualities=1,2,3,4,5",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:05:51.7718843Z",
+    "bytes": 74737,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "orderbook",
+    "url": "https://europe.albion-online-data.com/api/v2/stats/orderbook/T4_BAG,T6_2H_WARBOW%401,T4_ARMOR_CLOTH_SET3%402,T4_RUNE,T4_ROCK_LEVEL1%401,T7_FIBER_LEVEL1%401.json?locations=Black%20Market,Caerleon,Thetford,Lymhurst,Bridgewatch,Martlock,Fort%20Sterling,Brecilien",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:05:52.7868447Z",
+    "bytes": 116279,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "history-24h",
+    "url": "https://europe.albion-online-data.com/api/v2/stats/history/T4_BAG,T6_2H_WARBOW%401,T4_ARMOR_CLOTH_SET3%402,T4_RUNE,T4_ROCK_LEVEL1%401,T7_FIBER_LEVEL1%401.json?locations=Black%20Market,Caerleon,Thetford,Lymhurst,Bridgewatch,Martlock,Fort%20Sterling,Brecilien&date=2026-12-02&end_date=2026-12-10&time-scale=24",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:05:53.8011075Z",
+    "bytes": 36418,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "history-6h",
+    "url": "https://europe.albion-online-data.com/api/v2/stats/history/T4_BAG.json?locations=Black%20Market,Caerleon,Thetford,Lymhurst,Bridgewatch,Martlock,Fort%20Sterling,Brecilien&date=2026-12-02&end_date=2026-12-10&time-scale=6",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:05:54.8068625Z",
+    "bytes": 47236,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "history-1h",
+    "url": "https://europe.albion-online-data.com/api/v2/stats/history/T4_BAG.json?locations=Black%20Market,Caerleon,Thetford,Lymhurst,Bridgewatch,Martlock,Fort%20Sterling,Brecilien&date=2026-12-08&end_date=2026-12-10&time-scale=1",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:05:55.8208931Z",
+    "bytes": 18501,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "charts-24h",
+    "url": "https://europe.albion-online-data.com/api/v2/stats/charts/T4_BAG,T6_2H_WARBOW%401,T4_ARMOR_CLOTH_SET3%402,T4_RUNE,T4_ROCK_LEVEL1%401,T7_FIBER_LEVEL1%401.json?locations=Black%20Market,Caerleon,Thetford,Lymhurst,Bridgewatch,Martlock,Fort%20Sterling,Brecilien&date=2026-12-02&end_date=2026-12-10&time-scale=24",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:05:56.8257648Z",
+    "bytes": 22264,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "gold",
+    "url": "https://europe.albion-online-data.com/api/v2/stats/gold.json?count=24",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:05:57.8371091Z",
+    "bytes": 1201,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  },
+  {
+    "name": "festivities",
+    "url": "https://europe.albion-online-data.com/api/v2/stats/festivities",
+    "status": 200,
+    "fetchedAt": "2026-12-09T15:05:58.8507850Z",
+    "bytes": 585,
+    "headers": {
+      "Content-Encoding": "gzip"
+    }
+  }
+]
