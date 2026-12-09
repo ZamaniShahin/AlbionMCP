@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The MCP server Claude Code launches over stdio (HANDOFF.md 6.2-6.4). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Albion.Trader.Core\Albion.Trader.Core.csproj" />
+    <ProjectReference Include="..\Albion.Trader.Data\Albion.Trader.Data.csproj" />
+  </ItemGroup>
+
+</Project>

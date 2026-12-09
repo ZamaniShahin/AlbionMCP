@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Albion.Trader.Core/Albion.Trader.Core.csproj" />
+    <Project Path="src/Albion.Trader.Data/Albion.Trader.Data.csproj" />
+    <Project Path="src/Albion.Trader.Mcp/Albion.Trader.Mcp.csproj" />
+    <Project Path="src/Albion.Trader.Collector/Albion.Trader.Collector.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Albion.Trader.Core.Tests/Albion.Trader.Core.Tests.csproj" />
+    <Project Path="tests/Albion.Trader.Data.Tests/Albion.Trader.Data.Tests.csproj" />
+  </Folder>
+  <Folder Name="/solution-items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+  </Folder>
+</Solution>

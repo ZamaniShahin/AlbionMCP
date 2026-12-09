@@ -1,0 +1,24 @@
+<Project>
+
+  <!--
+    Central package management. Microsoft.* runtime packages follow the .NET 10 LTS line (10.0.x)
+    on purpose, even though 11.0.x exists: the app targets net10.0 (decision D2).
+    Packages for later phases are added when the first project needs them.
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+
+  <!--
+    Tests run on Microsoft Testing Platform (global.json "test.runner"): xunit.v3 4.x is MTP-v2 by default and
+    the .NET 10 SDK refuses VSTest for MTP apps. coverlet.MTP collects coverage; scripts/test.ps1 enforces the
+    per-project line and branch floors (docs/adr/0001).
+  -->
+  <ItemGroup Label="Tests">
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <PackageVersion Include="Shouldly" Version="4.3.0" />
+    <PackageVersion Include="coverlet.MTP" Version="10.1.1" />
+  </ItemGroup>
+
+</Project>

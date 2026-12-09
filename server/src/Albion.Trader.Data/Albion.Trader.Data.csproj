@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- SQLite, the dump importer, the AODP REST client and the NATS ingestor (HANDOFF.md 6.3). -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\Albion.Trader.Core\Albion.Trader.Core.csproj" />
+  </ItemGroup>
+
+</Project>

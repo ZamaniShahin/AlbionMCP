@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Pure domain: types, formulas, the path engine, strategies. No IO and no DI container (HANDOFF.md 6.3). -->
+
+</Project>

@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Albion.Trader.Core\Albion.Trader.Core.csproj" />
+  </ItemGroup>
+
+</Project>
