@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+server/publish/
+TestResults/
+
+# IDE and OS
+.vs/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json
+
+# Local data never belongs in the repository: the database, dumps, full recordings and logs
+# live in the data directory (ALBION_TRADER_HOME or %LOCALAPPDATA%\AlbionTrader).
+*.db
+*.db-shm
+*.db-wal

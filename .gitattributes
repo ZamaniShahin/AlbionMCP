@@ -1,0 +1,7 @@
+# Normalise text files to LF in the repository; the checkout follows the platform.
+* text=auto
+
+*.sh text eol=lf
+
+# Recorded payloads must stay byte-exact: no line-ending conversion, ever.
+server/tests/fixtures/** -text
